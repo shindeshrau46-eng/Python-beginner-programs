@@ -1,0 +1,20 @@
+#**********************shoping billin system**************************8
+
+cart={}
+total=0
+while True:
+    prod=input("enter product name:")
+    price=int(input("enter it's price:"))
+    cart[prod]=price
+    choice=input("do you want to add more items?: yes/no")
+    if choice.lower()=='no':
+        break
+for prod,price in cart.items():
+    print(f"product:{prod} | cost:{price}")
+total=sum(cart.values())
+print("total price:",total)
+if total > 1000:
+    dis=total-((10/100)*total)
+    print("you got 10 per discount hence, total bill is:",dis)
+else:
+    print("you have to pay:",total)

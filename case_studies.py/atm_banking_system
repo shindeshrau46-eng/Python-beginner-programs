@@ -1,0 +1,33 @@
+#*******************ATM banking system*******************************
+
+u=input("enter your name:")
+bal=1000000
+pin=1234
+pas=int(input('enter password:'))
+while pas!=pin:
+    if pas != pin:
+        pas=int(input("opps! incorrect password please try again:"))
+    else:
+        break
+while True:
+    op=int(input("select the operation you want to perform: 1)check balance ,2)deposit money,3)withdraw money,4)exit:"))
+
+    if op==1:
+        print("your total balance is :",bal)
+    elif op==2:
+        dep=int(input("enter the deposit amt:"))
+        bal=bal+dep
+        bal=(int(bal))
+        print("okey,now your total balance is:",bal)
+    elif op==3:
+        wed=int(input("enter the withdraw amt:"))
+        if wed>bal:
+            print("insufficient balance")
+        else:
+            bal=bal-wed
+            bal=int(bal)
+            print("okey,now your total balance is:",bal)
+    elif op==4:
+        print("Thank you , visit again!")
+        break
+    

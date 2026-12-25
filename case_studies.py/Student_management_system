@@ -1,0 +1,37 @@
+#*****************student management system**********************************
+
+name=input("enter your name:")
+age=int(input('enter your age:'))
+clg=input('enter college name:')
+course=input('enter course name:')
+print('your name is {} , you are {} years old, you are from {} college and your course name is {}'.format(name,age,clg,course))
+while True:
+    maths=int(input("enter your maths score:"))
+    if maths<0 or maths > 100:
+        print("invalid maths score")
+        maths=int(input("please try again:"))
+    else:
+        break
+while True:
+    eng=int(input("enter your eng score:"))
+    if eng<0 or eng > 100:
+        print("invalid eng score")
+        eng=int(input("please try again:"))
+    else:
+        break
+while True:
+    sci=int(input("enter your sci score:"))
+    if sci<0 or sci > 100:
+        print("invalid sci score")
+        sci=int(input("please try again:"))
+    else:
+        break
+print("you got{} in maths, {} in eng and {} in sci".format(maths,eng,sci))
+total=maths+eng+sci
+print("total marks you got:",total)
+per=total/300*100
+print("percentile you got:",per)
+if per<35:
+    print("your result: FAIL")
+else:
+    print("your result: PASS")

@@ -1,0 +1,17 @@
+#*********************number guessing gane***************************
+
+import random
+n=random.randint(1,100)
+count=0
+while count!=5:
+    guess=int(input("com'on you got 5 attempts guess the num:"))
+    count+=1
+    if guess<n:
+       print("oops! too low,try again:")
+    elif guess>n:
+        print("oops! too high,try again:")
+    else:
+        print("you guessed it correct")
+        break
+if count==5 and guess!=n:
+    print("the number is:",n)

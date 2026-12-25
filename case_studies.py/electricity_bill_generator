@@ -1,0 +1,56 @@
+#***********************electricity bill generator*************************
+
+while True:
+    u=int(input("enter units:"))
+    if u>=0 and u<=100:
+        bill=u*2
+        print("you have to pay:",bill)
+        if bill<500:
+            print("low consumption")
+        elif bill>=500 and bill<1500:
+            print("moderate consumption")
+        elif bill>=1500:
+            print("hight consumption")
+        break
+    elif u>=101 and u<=200:
+        bill=u*4
+        print("you have to pay:",bill)
+        if bill<500:
+            print("low consumption")
+        elif bill>=500 and bill<1500:
+            print("moderate consumption")
+        elif bill>=1500:
+            print("hight consumption")
+        break
+    elif u>=201 and u<=300:
+        bill=u*6
+        print("you have to pay:",bill)
+        if bill<500:
+            print("low consumption")
+        elif bill>=500 and bill<1500:
+            print("moderate consumption")
+        elif bill>=1500:
+            print("hight consumption")
+        break
+    elif u>300 and u<2000:
+        bill=u*8
+        print("you have to pay:",bill)
+        if bill<500:
+            print("low consumption")
+        elif bill>=500 and bill<1500:
+            print("moderate consumption")
+        elif bill>=1500:
+            print("hight consumption")
+        break
+    elif u>=2000:
+        bill=u+(u*(5/100))
+        print("you have consumed too much so you have to pay 5per surcharge, hence your bill is:",bill)
+        if bill<500:
+            print("low consumption")
+        elif bill>=500 and bill<1500:
+            print("moderate consumption")
+        elif bill>=1500:
+            print("hight consumption")
+        break
+    else:
+        u=int(input("invalid reading, try again:"))

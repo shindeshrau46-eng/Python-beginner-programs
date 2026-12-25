@@ -1,0 +1,87 @@
+# **********************quiz application**********************************
+
+marks=0
+name=input("hey what's your name?")
+print("hey {} we're gonna play a quiz now get ready buddy!!".format(name))
+while True:
+    ready=input("so are you ready to go? (yes/no)")
+    if ready.lower()=='no':
+        print("ohh!! , okey we'll play next time")
+    elif ready.lower()!='yes' and ready.lower()=='no':
+        print("hey you can only enter yes or no ")
+    else:
+        print("yee!! let's move forward then")
+        print("so, i'll give you a que and you have to answer the option number")
+        break
+print("**********************************************************************")
+q1=int(input("What's the chemical symbol for gold? " \
+"1)Au  2)Co  3)Al  4)Cu " \
+"common ans me:"))
+if q1==1:
+    marks+=1
+else:
+    pass
+
+print("**********************************************************************")
+
+q2=int(input("which planet in our solar system has the most moons? " \
+"1)earth  2)jupiter  3)saturn 4)mars" \
+"common ans me:"))
+if q2==3:
+    marks+=1
+else:
+    pass
+print("**********************************************************************")
+
+q3=int(input("what is the name of the longest river in the world? " \
+"1)amaezon  2)nile 3)yangtze 4)mississippi" \
+"common ans me:"))
+if q3==2:
+    marks+=1
+else:
+    pass
+print("**********************************************************************")
+
+q4=int(input("in which year india officially become a republic? " \
+"1)1947  2)1950  3)1987 4)1957" \
+"common ans me:"))
+if q4==2:
+    marks+=1
+else:
+    pass
+print("**********************************************************************")
+
+q5=int(input("which part of human eye controls the amount of light that enters it? " \
+"1)ratina  2)pupil  3)iris 4)cornea" \
+"common ans me:"))
+if q5==3:
+    marks+=1
+else:
+    pass
+print("**********************************************************************")
+
+print("hey we've completed the quiz")
+if marks==5:
+    print("Bro u tha real Aura, excillent buddy," \
+    "here's your result:",marks)
+elif marks==4:
+    print("oh! you missed it by 1 . but it's okey buddy still well played," \
+    "here's your result:",marks)
+elif marks==3:
+    print("oh! you missed it by 2 . but it's okey buddy better luck next time," \
+    "here's your result:",marks)
+elif marks==2:
+    print("opps! feeling bad for u . but it's okey buddy good luck next time," \
+    "here's your result:",marks)
+elif marks==1:
+    print("oh! try again next time bro it's okey," \
+    "here's your result:",marks)
+elif marks==0:
+    print("omg! try again next time bro it's okey," \
+    "here's your result:",marks)
+elif marks<0:
+    print("oh! this is peak! hahaha i'm not laughing ," \
+    "here's your result:",marks)
+else:
+    print("404 error")
+print("thank you for visiting bro!")
